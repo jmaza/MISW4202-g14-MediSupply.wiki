@@ -11,5 +11,8 @@ ARS-05 | Encargado de logística | Cálculo óptimo de rutas en ≤3 s | Como en
 ARS-06 | Usuario | Capacidad base: 100 pedidos/minuto | Como usuario quiero procesar 100 pedidos/min sostenido y escalar hasta 400/min por 1 hora durante campañas o emergencias.
 ARS-07 | Encargado de logistica | Algoritmo de Recomendación y solución óptima <2 s  | Como usuario debo recibir una solución óptima de cumplimiento e una orden de compra en menos de 2 segundos. 
 ARS-08 | Cliente Institucional | Estado de pedido en menos de 1 s  | Como cliente institucional, quiero consultar el estado de mi pedido y recibir respuesta en ≤1 segundo.
+ARS-09 | Auditoría | Trazabilidad completa  | Como auditor, quiero tener trazabilidad completa de cada producto desde su
+compra hasta su entrega o devolución.
+
 
 
