@@ -12,6 +12,5 @@ ARS-06 | Usuario | Capacidad base: 100 pedidos/minuto | Como usuario quiero proc
 ARS-07 | Encargado de logistica | Algoritmo de Recomendación y solución óptima <2 s  | Como usuario debo recibir una solución óptima de cumplimiento e una orden de compra en menos de 2 segundos. 
 ARS-08 | Cliente Institucional | Estado de pedido en menos de 1 s  | Como cliente institucional, quiero consultar el estado de mi pedido y recibir respuesta en ≤1 segundo.
 ARS-09 | Auditoría | Trazabilidad completa  | Como auditor, quiero tener trazabilidad completa de cada producto desde su compra hasta su entrega o devolución.
-
-
-
+ARS-10 | Seguridad | Alertas sospechosas  | Como encargado de seguridad, quiero recibir alertas automáticas por operaciones sospechosas,
+con capacidad de análisis en menos de 2 segundos.
