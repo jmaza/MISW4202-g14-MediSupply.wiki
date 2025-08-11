@@ -1,4 +1,4 @@
-## Backlog de historias de arquitectura – MediSupply (priorizado)
+## Backlog de historias de arquitectura – MediSupply
 
 
 Código | Usuario | Nombre | Descripción
