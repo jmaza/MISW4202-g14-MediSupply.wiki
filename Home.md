@@ -8,7 +8,5 @@ ARS-02 | Usuario administrativo | Consulta de inventario <2 s | Como usuario adm
 ARS-03 | Operario de bodega | Localizar producto en ≤1 s (con estado de lote) | Como operario, cuando busque un SKU, quiero localizar su ubicación en bodega en ≤1 s y ver fecha de vencimiento, temperatura requerida, lote y estado, para alistar rápido y con trazabilidad.
 ARS-04 | Encargado de logística | Monitoreo de flota con refresco ≤500 ms | Como encargado de logística, quiero ver la posición de todos los camiones en un mapa con actualización ≤500 ms, para reaccionar ante incidentes y desvíos.
 ARS-05 | Encargado de logística | Cálculo óptimo de rutas en ≤3 s | Como encargado de logística, quiero generar rutas óptimas considerando cadena de frío, seguridad y alto valor en ≤3 s, para despachar a tiempo.
-
-
-
+ARS-06 | Usuario | Capacidad base: 100 pedidos/minuto | Como usuario quiero procesar 100 pedidos/min sostenido y escalar hasta 400/min por 1 hora durante campañas o emergencias.
 
